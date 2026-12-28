@@ -81,6 +81,6 @@ npm run build:gas
 
 生成後はGASの`Index`を置き換え、「デプロイを管理」から新しいバージョンを反映します。`gas/Index.html`は自動生成物なので、直接編集しません。
 
-## 大なわ 八の字とびの しくみ（`oonawa/`）
+## 大なわ 八の字とびの しくみ
 
-同じ「変数を変えて結果の連鎖を見る」考え方で作った、八の字とびのシミュレータ。回数は「回すはやさ（bpm）・止まる回数・止まっている秒数・元に戻る秒数」の4つの式だけで出し、ほかの変数は動きだけを変える。先生画面で、児童画面に出す変数を1つずつ増やせる。公開手順は [`oonawa/README.md`](oonawa/README.md)。
+`taiiku` リポジトリの [`oonawa/`](https://github.com/sankisuguya-create/taiiku/tree/main/oonawa) に移した。
